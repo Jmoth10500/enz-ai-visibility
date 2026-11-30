@@ -1,9 +1,6 @@
 {
-  "status": "carried_forward",
-  "collected_utc": "2026-11-29T14:57:17Z",
-  "original_collected_utc": "2026-11-29T14:57:17Z",
-  "original_collected_run_date": "2026-11-29",
-  "carried_forward_reason": "Today's live fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); reusing last verified crawl from 2026-11-29 rather than fabricating fresh data.",
+  "status": "ok",
+  "collected_utc": "2026-11-30T18:12:37Z",
   "source": "evolutionnetzero.com sitemap_index.xml (Yoast SEO)",
   "collection_method": "direct HTTPS fetch, no auth",
   "pages_count": 53,
@@ -14,7 +11,6 @@
     "https://evolutionnetzero.com/commercial-heat-pump-readiness/",
     "https://evolutionnetzero.com/energy-sustainability-checklist/",
     "https://evolutionnetzero.com/evo-sunx/",
-    "https://evolutionnetzero.com/circular-economy/",
     "https://evolutionnetzero.com/third-party-verification-retrofit-energy-savings/",
     "https://evolutionnetzero.com/esos-phase-3-progress-update/",
     "https://evolutionnetzero.com/privacy-policy/",
@@ -61,17 +57,15 @@
     "https://evolutionnetzero.com/commercial-energy-procurement/",
     "https://evolutionnetzero.com/water-forensic-auditing/",
     "https://evolutionnetzero.com/find-the-right-solution/",
+    "https://evolutionnetzero.com/luxury-water-saving-showers/",
     "https://evolutionnetzero.com/cleanable-shower-head/"
   ],
   "posts": [
     "https://evolutionnetzero.com/blog/",
     "https://evolutionnetzero.com/blog/water-risk-visibility-business-resilience/",
     "https://evolutionnetzero.com/blog/find-energy-waste-first/",
-    "https://evolutionnetzero.com/blog/commercial-energy-audit-vs-epc/",
     "https://evolutionnetzero.com/blog/pub-restaurant-energy-costs/",
     "https://evolutionnetzero.com/blog/care-home-energy-costs/",
-    "https://evolutionnetzero.com/blog/mees-2030-commercial-landlords-epc-b/",
-    "https://evolutionnetzero.com/blog/esos-phase-4-deadline-guide/",
     "https://evolutionnetzero.com/blog/how-much-energy-do-commercial-buildings-waste/",
     "https://evolutionnetzero.com/blog/one-year-of-evolution-netzero/",
     "https://evolutionnetzero.com/blog/hotel-energy-bills-hidden-savings/",
@@ -85,6 +79,9 @@
     "https://evolutionnetzero.com/blog/what-is-a-commercial-energy-audit/",
     "https://evolutionnetzero.com/blog/hotel-energy-management-waste-sources/",
     "https://evolutionnetzero.com/blog/energy-price-volatility-building-resilience/",
-    "https://evolutionnetzero.com/blog/business-growth-dorset-net-zero-directory/"
+    "https://evolutionnetzero.com/blog/business-growth-dorset-net-zero-directory/",
+    "https://evolutionnetzero.com/blog/esos-phase-4-deadline-guide/",
+    "https://evolutionnetzero.com/blog/mees-2030-commercial-landlords-epc-b/",
+    "https://evolutionnetzero.com/blog/commercial-energy-audit-vs-epc/"
   ]
 }
