@@ -1,13 +1,10 @@
 {
-  "status": "carried_forward",
-  "collected_utc": "2026-12-07T18:17:41Z",
-  "original_collected_utc": "2026-12-07T18:17:41Z",
-  "original_collected_run_date": "2026-12-07",
-  "carried_forward_reason": "Today's live fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); reusing last verified crawl from 2026-12-07 rather than fabricating fresh data.",
+  "status": "ok",
+  "collected_utc": "2026-12-08T17:35:12Z",
   "source": "evolutionnetzero.com sitemap_index.xml (Yoast SEO)",
   "collection_method": "direct HTTPS fetch, no auth",
   "pages_count": 53,
-  "posts_count": 23,
+  "posts_count": 24,
   "pages": [
     "https://evolutionnetzero.com/",
     "https://evolutionnetzero.com/oh4-and-evo/",
@@ -86,6 +83,7 @@
     "https://evolutionnetzero.com/blog/esos-phase-4-deadline-guide/",
     "https://evolutionnetzero.com/blog/mees-2030-commercial-landlords-epc-b/",
     "https://evolutionnetzero.com/blog/commercial-energy-audit-vs-epc/",
-    "https://evolutionnetzero.com/blog/3d-building-tool-find-where-you-could-save/"
+    "https://evolutionnetzero.com/blog/3d-building-tool-find-where-you-could-save/",
+    "https://evolutionnetzero.com/blog/do-you-know-what-each-part-of-your-building-is-actually-using/"
   ]
 }
