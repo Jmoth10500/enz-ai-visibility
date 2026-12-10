@@ -1,9 +1,6 @@
 {
-  "status": "carried_forward",
-  "collected_utc": "2026-12-09T19:53:42Z",
-  "original_collected_utc": "2026-12-09T19:53:42Z",
-  "original_collected_run_date": "2026-12-09",
-  "carried_forward_reason": "Today's live fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); reusing last verified crawl from 2026-12-09 rather than fabricating fresh data.",
+  "status": "ok",
+  "collected_utc": "2026-12-10T21:53:46Z",
   "source": "evolutionnetzero.com sitemap_index.xml (Yoast SEO)",
   "collection_method": "direct HTTPS fetch, no auth",
   "pages_count": 53,
@@ -59,9 +56,9 @@
     "https://evolutionnetzero.com/hotel-sustainability-report-energy-audits/",
     "https://evolutionnetzero.com/commercial-energy-procurement/",
     "https://evolutionnetzero.com/water-forensic-auditing/",
-    "https://evolutionnetzero.com/find-the-right-solution/",
     "https://evolutionnetzero.com/luxury-water-saving-showers/",
-    "https://evolutionnetzero.com/cleanable-shower-head/"
+    "https://evolutionnetzero.com/cleanable-shower-head/",
+    "https://evolutionnetzero.com/find-the-right-solution/"
   ],
   "posts": [
     "https://evolutionnetzero.com/blog/",

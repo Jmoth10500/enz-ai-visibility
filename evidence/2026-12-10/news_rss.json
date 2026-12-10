@@ -1,54 +1,188 @@
 {
-  "collected_utc": "2026-12-10T07:38:21Z",
+  "collected_utc": "2026-12-10T21:54:59Z",
   "source_engine": "Google News RSS",
   "collection_method": "direct RSS fetch, no auth, no key",
-  "queries": [],
+  "queries": [
+    {
+      "query": "\"Evolution NetZero\"",
+      "url": "https://news.google.com/rss/search?q=%22Evolution%20NetZero%22&hl=en-GB&gl=GB&ceid=GB:en",
+      "result_count": 0,
+      "titles": []
+    },
+    {
+      "query": "hotel energy retrofit UK",
+      "url": "https://news.google.com/rss/search?q=hotel%20energy%20retrofit%20UK&hl=en-GB&gl=GB&ceid=GB:en",
+      "result_count": 78,
+      "titles": [
+        "Energy rules put UK hotel capex in focus - Hospitality Investor",
+        "Hotel owners urged to rethink refurbishment strategies - Boutique Hotel News",
+        "Pubs, restaurants and hotels slash bills with energy saving tool - GOV.UK",
+        "\u2018I wish I\u2019d thought of it myself\u2019: how shower heat recovery stops money going down the drain - The Guardian",
+        "Travelodge: Saving \u00a33m on Energy Costs | SMS - sms-solutions.com",
+        "Energy use in Europe\u2019s buildings rises 5% since 2021, with UK the most energy intensive - Property Week",
+        "The Cliffemount Hotel in Yorkshire to reopen in autumn 2027 - Boutique Hotelier",
+        "Studio Egret West submits 767-home Edgware scheme including pub retrofit - The Architects\u2019 Journal",
+        "Gold Standard: Leonardo Hotels achieves top Green Tourism status across entire portfolio - The Hotel Magazine",
+        "Retrofitting historic stock requires a pragmatic approach - MODUS | RICS",
+        "Jakarta solidifies climate leadership with new energy and water efficiency in buildings regulations and a showcase of green buildings - C40 Cities",
+        "CASE STUDY: How a Hammersmith hotel went energy efficient - London Borough of Hammersmith &amp; Fulham",
+        "City of London approves retrofit hotel scheme at Clements Lan ... - Hotel Owner",
+        "How smart buildings are revolutionising the hotel sector - www.howdengroup.com",
+        "Building the Case for Net Zero: Retrofitting Office Buildings - UK Green Building Council",
+        "Creating a More Sustainable Stay: Hilton Properties Championing Travel with Purpose - Stories From Hilton",
+        "Sustainability in the hospitality industry - Deloitte",
+        "Canal water to heat some of Liverpool\u2019s most famous buildings in hi-tech carbon-cutting scheme - Liverpool City Region Combined Authority",
+        "UK Net Zero Carbon Buildings Standard: What architects need to know about verification - RIBA",
+        "Britain\u2019s hospitality sector to save \u00a33 million under new scheme - GOV.UK",
+        "Clean Heat: Financing the transition - Energy UK",
+        "Energy efficiency advice on offer at Winter Warmer event - Liverpool Express",
+        "Dataset on occupant behavior, indoor environment, and energy use before and after dormitory retrofit - Nature",
+        "From grassroots sport to supermarkets, E.ON Control Solutions is helping make new energy work - E.ON Energy",
+        "Why hoteliers should look beyond EPC ratings when creating a \u2018green\u2019 hotel - Savills",
+        "Retrofitting and refurbishing \u2013 the hidden figures - Construction Management Magazine",
+        "What can hotels do about soaring energy costs? - Hospitality Investor",
+        "Three experts on the best ways to retrofit housing - MODUS | RICS",
+        "European assets report increased ESG interest - MODUS | RICS",
+        "How \u2018net-zero\u2019 hotels could make travel more climate-friendly - National Geographic",
+        "Whitbread opens its first all-electric Premier Inn hotel - edie",
+        "How can NABERS advance energy efficiency in commercial buildings? - elementallondon.show",
+        "How UAE is legislating to decarbonise buildings - MODUS | RICS",
+        "How to supercharge the world\u2019s small and midsize buildings - Financial Times",
+        "Sustainability remains a key driver for European real estate investors - JLL",
+        "Hotel recognised with international award for its commitment to sustainability - Great British Life",
+        "Make retrofits Sydney government offices into five-star hotel - The Architects\u2019 Journal",
+        "UK tradespeople are more knowledgeable on energy efficiency than ever - New research suggests - Installer Online",
+        "Making Energy Greener proud to be recognised in two categories at 2025 Energy Efficiency Awards - Stand Up For Southport",
+        "Limescale protection in commercial heating and hot water systems \u2013 the numbers that add up to significant savings - elementallondon.show",
+        "Rooftop greenhouses in Heathrow and coffee fertiliser: how Marriott is meeting its carbon-reduction goals - The Caterer",
+        "Radisson Advances Net Zero Ambitions - THP News",
+        "The importance of ESG in hospitality: a strategic guide for hotels - BE News",
+        "Brampton House opens as Torbay Council launches first \u2018Hotels to Homes\u2019 social rent apartments - Torbay Weekly",
+        "AI monitoring helps Marriott Hotels to slash food waste - edie",
+        "BC SoftWear tackles sustainability, one bathrobe at a time - The Hotel Magazine",
+        "Marriott hotels using energy demand reduction to cut carbon footprint - The Guardian",
+        "Sustainable technologies: How smart hotels reduce environmental impact - Hospitality Net",
+        "News | Inside Meli\u00e1 Hotels International's sustainability journey - CoStar",
+        "Energy efficiency changes for rental properties \u2013 deadline pushed back to 2030 - Simply Business",
+        "Adaptation 2025: Field Data Confirms CO\u2082 Heat Pump-Chiller Efficiency in Hotel in Goa, India - NaturalRefrigerants.com",
+        "RSM: Scotland\u2019s hotel performance holds up, but uncertainty ahead amid geopolitical tensions - Scottish Financial News",
+        "Occupancy and ADR hold up but uncertainty ahead amid geopolitical tensions - Boutique Hotelier",
+        "AJ Retrofit Awards 2022 shortlists revealed: Cultural, community, leisure - The Architects\u2019 Journal",
+        "Solar deck tech cuts fuel use on bulk carriers - The Engineer",
+        "Z Hotels' Leicester Square Property Hits the Market for \u00a342m - Hotel News Resource",
+        "Universal Gas Solutions success at Energy Efficiency Awards - Luton Today",
+        "Green light for hotel conversion of listed warehouse in Edinburgh\u2019s UNESCO World Heritage Site - Building Design",
+        "How Oxford United\u2019s all-electric stadium was designed - Construction Management Magazine",
+        "Raising The Standard: Orms retrofits Camden Council offices into hotel - The Architects\u2019 Journal",
+        "Hotsat-1 satellite launched to identify energy inefficient buildings - Dezeen",
+        "Best energy efficient appliances for your home, tested by the GHI - Good Housekeeping",
+        "Edinburgh In Winter: Energy, Conservation And The Comfort Of A Wealthy Nation \u2013 Analysis - Eurasia Review",
+        "Better Green Living secures refurbishment project at Edgbaston Park Hotel - BDC Magazine",
+        "The judicial paralysis in Maspalomas is driving millions of TUI tourists to Vietnam, Bhutan and the Eastern Mediterranean - Maspalomas 24h",
+        "UK's first Mareno M Series suite fitted at The Mount Somerset - Foodservice Equipment Journal",
+        "Energy efficiency specialist Robin Thom scoops Energy Efficiency Consultant of the year awards - Installer Online",
+        "Cooling with less carbon - Modern Building Services",
+        "A fresh look at hotel heating and cooling - Modern Building Services",
+        "ABB\u2013Arkitech collaboration delivers significant HVAC efficiency gains for MSC Magnifica - ABB",
+        "Premier hotel benefits from premium Remeha boilers - Specification Online",
+        "Energy Efficiency Workshop Held For Hotels - Bernews",
+        "CDL sees $28m in savings from energy-efficient measures at eight office buildings - The Straits Times",
+        "UK and German hotels juggle energy shock as recovery continues - thetraveler.org",
+        "Energy Management In The Hospitality Market Size &amp; Forecast - Market Growth Reports",
+        "Approval for major Talland Bay Hotel refurbishment - Cornish times",
+        "Runswick Bay hotel to be transformed into a UK first featuring 'design-led rooms and stunning views' - Teesside Live",
+        "John, 73, saves \u00a310 a month on energy bills thanks to free green homes scheme - Clacton Gazette"
+      ]
+    },
+    {
+      "query": "hotel HVAC optimisation",
+      "url": "https://news.google.com/rss/search?q=hotel%20HVAC%20optimisation&hl=en-GB&gl=GB&ceid=GB:en",
+      "result_count": 16,
+      "titles": [
+        "EEA appoints PURE AALTO as Engineering Partner and launches Hospitality Engineering Forum - Hospitality Net",
+        "Menara Astra Pioneers AI HVAC Optimisation in Jakarta - Colliers",
+        "Hotel Tech-in: The AI-powered HVAC system cutting costs for hoteliers - Hotel Dive",
+        "Net zero hotels: why carbon reduction must precede carbon trading - Boutique Hotel News",
+        "Case Study: Government recognition for Smart Optimisation project - Modern Building Services",
+        "How Hotel Cost Controls Will Change in 2026 - Hospitality Net",
+        "Doing more with less - Hotelier India",
+        "How technology is revolutionising UAE hospitality - Gulf News",
+        "JW Marriott Mumbai Juhu introduces ARC, a vision for sustainable hospitality - ETHospitalityWorld",
+        "How a five-star hotel is using technology to deliver on the difficult task of sustainable luxury - Scroll.in",
+        "The Westin Mumbai Garden City achieves LEED Platinum Certification - ETHospitalityWorld",
+        "AI and Sustainable Hospitality: Boon or Bane? - Hospitality Net",
+        "Energy efficiency through HVAC systems - Hotelier India",
+        "Green is the new gold: ESG as a growth driver in hospitality - ETHospitalityWorld",
+        "JW Marriott Hotel Bengaluru marks 11 years of excellence - Hotelier India",
+        "Energy Management In The Hospitality Market Size &amp; Forecast - Market Growth Reports"
+      ]
+    },
+    {
+      "query": "hotel decarbonisation UK",
+      "url": "https://news.google.com/rss/search?q=hotel%20decarbonisation%20UK&hl=en-GB&gl=GB&ceid=GB:en",
+      "result_count": 26,
+      "titles": [
+        "Pubs, restaurants and hotels slash bills with energy saving tool - GOV.UK",
+        "W.R.E.C.S.A.M bug hotel installed at T\u0177 Mawr Country Park - news.wrexham.gov.uk",
+        "LIVE SECTOR REACTIONS: UK ETS expansion delayed - letsrecycle.com",
+        "From stranded asset to Five-Star returns: the legal reality of hotel conversions in the UK - Macfarlanes",
+        "Scotland's new energy minister to join industry leaders at OEUK Carbon Capture and Hydrogen Summit - Offshore Energies UK (OEUK)",
+        "Maritime Transport crowned Sustainability winner at RFG Awards 2026 - MultiModal UK",
+        "Why hotel industry must get sustainability right - MODUS | RICS",
+        "UK-wide collaboration in focus at OEUK\u2019s first CCS &amp; Hydrogen summit - Offshore Energies UK (OEUK)",
+        "Mega hotel and homes plan for historic Derbyshire HQ set for approval despite concerns - Derbyshire Live",
+        "Sustainability in the hospitality industry - Deloitte",
+        "Canal water to heat some of Liverpool\u2019s most famous buildings in hi-tech carbon-cutting scheme - Liverpool City Region Combined Authority",
+        "Britain\u2019s hospitality sector to save \u00a33 million under new scheme - GOV.UK",
+        "How research on industrial decarbonisation benefits from interdisciplinary collaboration - University of Bath",
+        "Whitbread gains SBTi validation and reinforces commitment to net zero with detailed transition plan - Whitbread",
+        "Premier Inn: \"Force for Good\" - more than green energy - Hospitality Inside",
+        "Dr Vincent Walsh named director of decarbonisation at Levy UK + Ireland - The Caterer",
+        "Insight - The cost of net zero: social landlords\u2019 decarbonisation plans revealed - Inside Housing",
+        "Decarbonising Transport Awards 2026: Robert Llewellyn to hos - TransportXtra",
+        "Sustainability remains a key driver for European real estate investors - JLL",
+        "Hotel financing: key considerations for lenders in a resurging market - Macfarlanes",
+        "Insights for a brighter way - JLL",
+        "D-Day looms for Highland Council on plans for massive expansion of Inverness campus including hotel, shops and commercial units - Strathspey Herald",
+        "Mandarin Oriental Hyde Park London - businessfocusmagazine.com",
+        "Britain Imposes New Travel Permit Requirement on Europeans - Hotel Online",
+        "WTTC Urges Travel &amp; Tourism to Join Forces to Scale Up Sustainable Fuel - World Travel &amp; Tourism Council (WTTC)",
+        "Minster Lovell hotel claims a hydro-power \u2018first\u2019 - Oxford Mail"
+      ]
+    },
+    {
+      "query": "SensorFlow hotel",
+      "url": "https://news.google.com/rss/search?q=SensorFlow%20hotel&hl=en-GB&gl=GB&ceid=GB:en",
+      "result_count": 7,
+      "titles": [
+        "The Singaporean Startup Creating IoT Solutions to Transform the Energy Industry - Hive Life Magazine",
+        "SensorFlow utilizes cleantech to help hotels stay afloat during COVID-19: Startup Stories - KrASIA",
+        "SensorFlow provides smart energy management for hotels in Malaysia - Digital News Asia",
+        "7 smart innovations from Southeast Asia to speed up the energy transition - Eco-Business",
+        "Ultima Asia Technology Expands Market Presence With Opening of Singapore Office | - Hotel Technology News",
+        "SensorFlow raises US$2.7mil in Series A funding - Digital News Asia",
+        "Saikrishnan Ranganathan - Co-Founder &amp; CEO, SensorFlow - yespress.io"
+      ]
+    },
+    {
+      "query": "Telnergy",
+      "url": "https://news.google.com/rss/search?q=Telnergy&hl=en-GB&gl=GB&ceid=GB:en",
+      "result_count": 0,
+      "titles": []
+    },
+    {
+      "query": "Envigilance hotel",
+      "url": "https://news.google.com/rss/search?q=Envigilance%20hotel&hl=en-GB&gl=GB&ceid=GB:en",
+      "result_count": 0,
+      "titles": []
+    }
+  ],
   "gdelt": [],
   "unavailable_sources": [
     {
-      "source": "evolutionnetzero.com sitemap",
-      "status": "carried_forward",
-      "reason": "Today's live fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); reusing last verified crawl from 2026-12-09 rather than fabricating fresh data."
-    },
-    {
-      "source": "Google News RSS (\"Evolution NetZero\")",
-      "status": "unavailable this run",
-      "reason": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
-    },
-    {
-      "source": "Google News RSS (hotel energy retrofit UK)",
-      "status": "unavailable this run",
-      "reason": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
-    },
-    {
-      "source": "Google News RSS (hotel HVAC optimisation)",
-      "status": "unavailable this run",
-      "reason": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
-    },
-    {
-      "source": "Google News RSS (hotel decarbonisation UK)",
-      "status": "unavailable this run",
-      "reason": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
-    },
-    {
-      "source": "Google News RSS (SensorFlow hotel)",
-      "status": "unavailable this run",
-      "reason": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
-    },
-    {
-      "source": "Google News RSS (Telnergy)",
-      "status": "unavailable this run",
-      "reason": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
-    },
-    {
-      "source": "Google News RSS (Envigilance hotel)",
-      "status": "unavailable this run",
-      "reason": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
-    },
-    {
       "source": "GDELT DOC 2.0 API (\"Evolution NetZero\")",
       "status": "unavailable this run",
-      "reason": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+      "reason": "HTTP Error 429: Too Many Requests",
       "action": "Retry next scheduled run. Do not substitute an estimate."
     }
   ]
