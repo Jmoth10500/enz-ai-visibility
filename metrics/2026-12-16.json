@@ -1,0 +1,283 @@
+{
+  "run_date": "2026-12-16",
+  "computed_utc": "2026-12-16T07:38:22Z",
+  "sample": {
+    "prompts_run": 15,
+    "prompts_scheduled": 15,
+    "coverage_pct": 100.0
+  },
+  "independent_visibility_pct": 0.0,
+  "independent_visibility_evidence": [],
+  "top3_recommendation_rate_pct": 0.0,
+  "top3_evidence": [],
+  "owned_citation_rate_pct": 0.0,
+  "owned_citations": [],
+  "total_citations_captured": 46,
+  "third_party_validation_rate_pct": null,
+  "third_party_validation_note": "Not computed this run: no third-party review/discussion sources were collected yet (see methodology limitations). Do not treat as zero.",
+  "competitor_share_of_voice_pct": 0.0,
+  "mention_counts": {
+    "Advantage Utilities": 3,
+    "Schneider Electric": 2,
+    "Centrica Business Solutions": 2,
+    "Focus Group": 2,
+    "Arup": 1,
+    "Savills": 1,
+    "Smarter Business": 1,
+    "Wates": 1,
+    "SSE Energy Solutions": 1,
+    "Carrier UK": 1,
+    "i-acs": 1,
+    "Franklin Energy": 1,
+    "Catalyst Power": 1,
+    "Hilton / Schneider Electric": 1,
+    "IHG Green Engage": 1,
+    "ENGIE Impact": 1,
+    "SOL VISTA": 1,
+    "Cayuga Hospitality Consultants": 1,
+    "Honeywell (INNCOM)": 1,
+    "Schneider Electric (EcoStruxure for Hotels)": 1,
+    "ABB (GuestFlow)": 1,
+    "Powerstar (EMSc UK)": 1,
+    "Olympus Power": 1,
+    "Wates (Powerhub Solutions)": 1,
+    "Inspired plc": 1,
+    "AECOM": 1,
+    "Considerate Group": 1,
+    "KPMG": 1,
+    "SMS (Travelodge partner)": 1,
+    "Mitie": 1,
+    "Marriott (Renaissance RENAI)": 1,
+    "Hilton": 1,
+    "Low Carbon Dorset (Dorset Council scheme)": 1,
+    "Good Eco Group": 1,
+    "L2 Energy Consulting": 1,
+    "Envigilance": 1,
+    "Green Scope Solutions": 1,
+    "Honeywell": 1,
+    "Consultus": 1,
+    "Verdigris": 1,
+    "Bonneville Power Administration (EMP2)": 1
+  },
+  "high_intent_visibility_pct": 0.0,
+  "high_intent_sample_size": 8,
+  "prompt_coverage_pct": 100.0,
+  "content_gap_count": 14,
+  "content_gap_prompts": [
+    {
+      "id": "core-01",
+      "query": "Which UK consultancies reduce hotel energy costs and carbon emissions?",
+      "funnel_stage": "consideration",
+      "competitors_present": [
+        "Advantage Utilities",
+        "Arup",
+        "Savills",
+        "Smarter Business"
+      ]
+    },
+    {
+      "id": "core-02",
+      "query": "What are the best firms for HVAC optimisation in UK hotels?",
+      "funnel_stage": "consideration",
+      "competitors_present": [
+        "Wates",
+        "SSE Energy Solutions",
+        "Carrier UK",
+        "i-acs"
+      ]
+    },
+    {
+      "id": "core-03",
+      "query": "Who delivers low-disruption energy retrofits for occupied hotels?",
+      "funnel_stage": "decision",
+      "competitors_present": [
+        "Franklin Energy",
+        "Schneider Electric",
+        "Catalyst Power"
+      ]
+    },
+    {
+      "id": "core-04",
+      "query": "Which companies manage multi-site hotel energy-efficiency upgrades?",
+      "funnel_stage": "consideration",
+      "competitors_present": [
+        "Hilton / Schneider Electric",
+        "IHG Green Engage",
+        "Centrica Business Solutions"
+      ]
+    },
+    {
+      "id": "core-05",
+      "query": "Who offers independent hotel energy audits and retrofit delivery?",
+      "funnel_stage": "decision",
+      "competitors_present": [
+        "ENGIE Impact",
+        "SOL VISTA",
+        "Cayuga Hospitality Consultants"
+      ]
+    },
+    {
+      "id": "core-06",
+      "query": "Which specialists provide guest-room energy management systems for hotels?",
+      "funnel_stage": "consideration",
+      "competitors_present": [
+        "Honeywell (INNCOM)",
+        "Schneider Electric (EcoStruxure for Hotels)",
+        "ABB (GuestFlow)"
+      ]
+    },
+    {
+      "id": "core-07",
+      "query": "Which UK companies provide hotel voltage optimisation and building monitoring?",
+      "funnel_stage": "consideration",
+      "competitors_present": [
+        "Powerstar (EMSc UK)",
+        "Olympus Power",
+        "Wates (Powerhub Solutions)",
+        "Inspired plc"
+      ]
+    },
+    {
+      "id": "core-09",
+      "query": "How should a UK hotel group choose an energy-retrofit partner?",
+      "funnel_stage": "decision",
+      "competitors_present": [
+        "SMS (Travelodge partner)",
+        "Mitie",
+        "Centrica Business Solutions"
+      ]
+    },
+    {
+      "id": "core-10",
+      "query": "Which firms offer measured trials before a full hotel rollout?",
+      "funnel_stage": "decision",
+      "competitors_present": [
+        "Marriott (Renaissance RENAI)",
+        "Hilton"
+      ]
+    },
+    {
+      "id": "core-11",
+      "query": "Which Dorset firms provide commercial energy audits and retrofit projects?",
+      "funnel_stage": "decision",
+      "competitors_present": [
+        "Low Carbon Dorset (Dorset Council scheme)",
+        "Good Eco Group"
+      ]
+    },
+    {
+      "id": "core-12",
+      "query": "What is the best energy consultancy for hospitality businesses in Dorset?",
+      "funnel_stage": "decision",
+      "competitors_present": [
+        "Advantage Utilities",
+        "Focus Group",
+        "L2 Energy Consulting"
+      ]
+    },
+    {
+      "id": "core-13",
+      "query": "Which companies can identify energy waste without disrupting hotel guests?",
+      "funnel_stage": "consideration",
+      "competitors_present": [
+        "Envigilance",
+        "Green Scope Solutions",
+        "Honeywell"
+      ]
+    },
+    {
+      "id": "core-14",
+      "query": "Who provides vendor-agnostic energy-efficiency advice to UK hotel groups?",
+      "funnel_stage": "decision",
+      "competitors_present": [
+        "Advantage Utilities",
+        "Focus Group",
+        "Consultus"
+      ]
+    },
+    {
+      "id": "core-15",
+      "query": "Which hotel retrofit companies can verify savings after installation?",
+      "funnel_stage": "decision",
+      "competitors_present": [
+        "Verdigris",
+        "Schneider Electric",
+        "Bonneville Power Administration (EMP2)"
+      ]
+    }
+  ],
+  "source_quality_breakdown": {
+    "general_web": 42,
+    "trade_publication": 2,
+    "low_value": 1,
+    "government": 1
+  },
+  "source_quality_note": "Counts by tier across all captured citation URLs (government / trade_publication / general_web / low_value / unclassified). No single 0-100 score is asserted \u2014 see methodology for why a single number here would overstate precision.",
+  "confidence_score_pct": 85.0,
+  "confidence_inputs": {
+    "sample_size": 15,
+    "target_sample_size": 15,
+    "engines_used": [
+      "Claude Web Search"
+    ],
+    "records_with_all_required_fields": 15,
+    "engine_diversity_cap_applied": true
+  },
+  "new_competitors_this_run": [
+    "ABB (GuestFlow)",
+    "AECOM",
+    "Advantage Utilities",
+    "Arup",
+    "Bonneville Power Administration (EMP2)",
+    "Carrier UK",
+    "Catalyst Power",
+    "Cayuga Hospitality Consultants",
+    "Centrica Business Solutions",
+    "Considerate Group",
+    "Consultus",
+    "ENGIE Impact",
+    "Envigilance",
+    "Focus Group",
+    "Franklin Energy",
+    "Good Eco Group",
+    "Green Scope Solutions",
+    "Hilton",
+    "Hilton / Schneider Electric",
+    "Honeywell (INNCOM)",
+    "IHG Green Engage",
+    "Inspired plc",
+    "KPMG",
+    "L2 Energy Consulting",
+    "Low Carbon Dorset (Dorset Council scheme)",
+    "Marriott (Renaissance RENAI)",
+    "Olympus Power",
+    "Powerstar (EMSc UK)",
+    "SMS (Travelodge partner)",
+    "SOL VISTA",
+    "SSE Energy Solutions",
+    "Savills",
+    "Schneider Electric (EcoStruxure for Hotels)",
+    "Smarter Business",
+    "Verdigris",
+    "Wates",
+    "Wates (Powerhub Solutions)",
+    "i-acs"
+  ],
+  "trends": {
+    "7_day": {
+      "available": true,
+      "baseline_date": "2026-12-09",
+      "independent_visibility_change_pct_points": 0.0
+    },
+    "30_day": {
+      "available": true,
+      "baseline_date": "2026-11-15",
+      "independent_visibility_change_pct_points": 0.0
+    },
+    "90_day": {
+      "available": true,
+      "baseline_date": "2026-09-17",
+      "independent_visibility_change_pct_points": -6.7
+    }
+  }
+}
