@@ -1,13 +1,10 @@
 {
-  "status": "carried_forward",
-  "collected_utc": "2026-12-16T16:38:28Z",
-  "original_collected_utc": "2026-12-16T16:38:28Z",
-  "original_collected_run_date": "2026-12-16",
-  "carried_forward_reason": "Today's live fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); reusing last verified crawl from 2026-12-16 rather than fabricating fresh data.",
+  "status": "ok",
+  "collected_utc": "2026-12-17T12:16:18Z",
   "source": "evolutionnetzero.com sitemap_index.xml (Yoast SEO)",
   "collection_method": "direct HTTPS fetch, no auth",
   "pages_count": 51,
-  "posts_count": 27,
+  "posts_count": 28,
   "pages": [
     "https://evolutionnetzero.com/",
     "https://evolutionnetzero.com/oh4-and-evo/",
@@ -88,6 +85,7 @@
     "https://evolutionnetzero.com/blog/could-your-showers-be-using-more-water-than-they-need-to/",
     "https://evolutionnetzero.com/blog/esos-phase-4-deadline-guide/",
     "https://evolutionnetzero.com/blog/hotel-energy-management-waste-sources/",
-    "https://evolutionnetzero.com/blog/is-your-electrical-supply-quietly-costing-you-more-than-it-should/"
+    "https://evolutionnetzero.com/blog/is-your-electrical-supply-quietly-costing-you-more-than-it-should/",
+    "https://evolutionnetzero.com/blog/what-is-your-roof-actually-telling-you-the-case-for-drone-and-thermal-surveys/"
   ]
 }
