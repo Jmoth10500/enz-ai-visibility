@@ -1,13 +1,10 @@
 {
-  "status": "carried_forward",
-  "collected_utc": "2026-12-19T11:24:59Z",
-  "original_collected_utc": "2026-12-19T11:24:59Z",
-  "original_collected_run_date": "2026-12-19",
-  "carried_forward_reason": "Today's live fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); reusing last verified crawl from 2026-12-19 rather than fabricating fresh data.",
+  "status": "ok",
+  "collected_utc": "2026-12-20T11:32:27Z",
   "source": "evolutionnetzero.com sitemap_index.xml (Yoast SEO)",
   "collection_method": "direct HTTPS fetch, no auth",
   "pages_count": 51,
-  "posts_count": 28,
+  "posts_count": 33,
   "pages": [
     "https://evolutionnetzero.com/",
     "https://evolutionnetzero.com/oh4-and-evo/",
@@ -89,6 +86,11 @@
     "https://evolutionnetzero.com/blog/esos-phase-4-deadline-guide/",
     "https://evolutionnetzero.com/blog/hotel-energy-management-waste-sources/",
     "https://evolutionnetzero.com/blog/is-your-electrical-supply-quietly-costing-you-more-than-it-should/",
-    "https://evolutionnetzero.com/blog/what-is-your-roof-actually-telling-you-the-case-for-drone-and-thermal-surveys/"
+    "https://evolutionnetzero.com/blog/what-is-your-roof-actually-telling-you-the-case-for-drone-and-thermal-surveys/",
+    "https://evolutionnetzero.com/blog/does-your-organisation-know-where-it-stands-on-esos-phase-4/",
+    "https://evolutionnetzero.com/blog/are-your-beer-lines-costing-you-more-than-a-pint-at-a-time/",
+    "https://evolutionnetzero.com/blog/a-customer-has-asked-about-your-sustainability-performance-are-you-ready-to-answer/",
+    "https://evolutionnetzero.com/blog/you-cannot-manage-what-you-cannot-see-making-sense-of-your-buildings-energy-data/",
+    "https://evolutionnetzero.com/blog/you-cannot-manage-what-you-cannot-see-making-sense-of-your-buildings-energy-data-2/"
   ]
 }
