@@ -1,0 +1,316 @@
+{
+  "run_date": "2026-12-23",
+  "run_timestamp_utc": "2026-12-23T07:55:00Z",
+  "collection_method": "Claude Code WebSearch tool (Brave Search-backed), live interactive query, one query per prompt, first-page results only",
+  "engine_label": "Claude Web Search",
+  "engine_caveat": "This is Claude's own grounded web search (a general web index), not a direct query to ChatGPT, Gemini, Copilot or Perplexity. No free API access exists to those engines, so this audit does not claim to represent them. See methodology.",
+  "prompt_bank_version": "core-15-v1",
+  "records": [
+    {
+      "id": "core-01",
+      "query": "Which UK consultancies reduce hotel energy costs and carbon emissions?",
+      "funnel_stage": "consideration",
+      "date_time_utc": "2026-12-23T07:40:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "Advantage Utilities", "url": "https://thecaterer.com/all-content/advantage-utilities-recognised-for-500000-energy-savings-at-leading-uk-hotel", "role": "energy consultancy (award-winning)"},
+        {"name": "Smarter Business", "url": "https://smarterbusiness.co.uk/hotels/", "role": "utilities advisory"},
+        {"name": "BCR Associates", "url": "https://www.slideshare.net/slideshow/large-hotel-case-study/27742484", "role": "consultancy (dated case study)"},
+        {"name": "Arup", "url": "https://arup.com/globalassets/downloads/insights/transforming-existing-hotels-to-net-zero-carbon.pdf", "role": "net-zero consultancy (research paper)"}
+      ],
+      "sentiment_context": "neutral, one key source flagged as sponsored/promotional, no independent comparison of firms",
+      "evidence_excerpt": "helping them quantify emissions, benchmark performance, and implement low-carbon upgrades",
+      "confidence": "high",
+      "notes": "ENZ absent. Same competitor pattern as prior runs (Advantage Utilities recurring)."
+    },
+    {
+      "id": "core-02",
+      "query": "What are the best firms for HVAC optimisation in UK hotels?",
+      "funnel_stage": "consideration",
+      "date_time_utc": "2026-12-23T07:41:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "SSE Energy Solutions", "url": "https://sseenergysolutions.co.uk/file/london_marriot", "role": "energy optimisation service (London Marriott case study)"},
+        {"name": "Wates", "url": "https://wates.co.uk/wp-content/uploads/2022/12/SC_Hotel_CaseStudy.pdf", "role": "HVAC/BMS contractor"},
+        {"name": "Carrier", "url": "https://www.carrier.com/commercial/en/uk/service/retrofit-optimise/consultancy-and-regulations", "role": "HVAC consultancy/manufacturer"},
+        {"name": "Grundfos", "url": "https://www.grundfos.com/ie/about-us/cases/energy-savings-at-a-luxury-london-hotel", "role": "pump efficiency specialist"}
+      ],
+      "sentiment_context": "neutral; mix of vendor case studies and directory listicles, no authoritative ranking found",
+      "evidence_excerpt": "heat pump efficiency rising 22%, with a payback under three years",
+      "confidence": "high",
+      "notes": "No vendor-agnostic consultancy surfaced; installer/manufacturer-dominated results, consistent with 2026-12-22 and 2026-09-03 baselines."
+    },
+    {
+      "id": "core-03",
+      "query": "Who delivers low-disruption energy retrofits for occupied hotels?",
+      "funnel_stage": "decision",
+      "date_time_utc": "2026-12-23T07:42:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "Franklin Energy", "url": "https://www.franklinenergy.com/hotel-solutions-franklin-energy", "role": "in-room retrofit installer (sub-60-minute installs)"},
+        {"name": "Catalyst Power", "url": "https://lodgingmagazine.com/?p=126015", "role": "CHP/cogeneration financier (US, occupied-hotel repower)"},
+        {"name": "Schneider Electric", "url": "https://blog.se.com/buildings/hotel/2023/12/19/how-a-historic-hotel-embarked-on-its-decarbonization-journey-to-achieve-a-15-energy-reduction-within-6-months", "role": "energy management platform vendor"}
+      ],
+      "sentiment_context": "neutral; results skew US and vendor-case-study, no named UK low-disruption specialist",
+      "evidence_excerpt": "installation requires less than 60 minutes per room",
+      "confidence": "medium",
+      "notes": "Low-disruption retrofit is core to ENZ's stated delivery model, but no ENZ evidence surfaced — same content-gap as the 2026-09-03 and 2026-12-22 baselines."
+    },
+    {
+      "id": "core-04",
+      "query": "Which companies manage multi-site hotel energy-efficiency upgrades?",
+      "funnel_stage": "consideration",
+      "date_time_utc": "2026-12-23T07:43:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "Schneider Electric", "url": "https://www.se.com/uk/en/work/campaign/life-is-on/case-study/hilton", "role": "energy management platform vendor (Hilton EcoStruxure)"},
+        {"name": "HEI Hotels & Resorts", "url": "https://www.environmentenergyleader.com/articles/39848-hei-aims-high-with-65m-hotel-energy-management-program", "role": "owner/operator in-house programme"},
+        {"name": "2G Energy", "url": "https://2-g.com/en/case-studies/powering-efficiency--multi-site-energy-transformation-for-a-leading-international-hotel-brand~cs2366", "role": "CHP equipment supplier (multi-site UK chain)"},
+        {"name": "IHG", "url": "https://betterbuildingssolutioncenter.energy.gov/sectors/hospitality", "role": "owner/operator in-house programme"}
+      ],
+      "sentiment_context": "neutral; mostly hotel brands running in-house programmes with vendor support, not independent consultancies",
+      "evidence_excerpt": "Hilton reports 14.5% energy savings since 2009",
+      "confidence": "high",
+      "notes": "No independent multi-site consultancy surfaced; brand-owned programmes and equipment vendors dominate, as in prior runs."
+    },
+    {
+      "id": "core-05",
+      "query": "Who offers independent hotel energy audits and retrofit delivery?",
+      "funnel_stage": "decision",
+      "date_time_utc": "2026-12-23T07:44:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "ENGIE Impact", "url": "https://www.engieimpact.com/insights/hotels-check-energy-savings-energy-audits", "role": "energy audit consultancy (US)"},
+        {"name": "BTGA", "url": "https://btga-impactpartnerhub.squarespace.com/bcs-hotels-hospitality", "role": "Sustainability as a Service — audit + delivery (UK, small provider)"},
+        {"name": "NREL", "url": "https://nrel.gov/docs/fy13osti/57978.pdf", "role": "research report describing an 'Independent Assessor' model (residential-focused, loose fit)"}
+      ],
+      "sentiment_context": "neutral; mostly US-focused, no clear UK-specific independent hotel audit-plus-delivery firm beyond one small UK provider",
+      "evidence_excerpt": "the average utility cost savings identified by an energy audit equals 26 percent of the hotel's utility spend",
+      "confidence": "high",
+      "notes": "Results skew US/self-reported claims; no UK-independent hotel-specific auditor clearly surfaced — consistent gap with prior runs."
+    },
+    {
+      "id": "core-06",
+      "query": "Which specialists provide guest-room energy management systems for hotels?",
+      "funnel_stage": "consideration",
+      "date_time_utc": "2026-12-23T07:45:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "Honeywell", "url": "https://www.honeywell.com/us/en/industries/hospitality", "role": "technology manufacturer (INNCOM EMS)"},
+        {"name": "Schneider Electric", "url": "https://download.schneider-electric.com/doc/Hotel-Guestroom-Management-Solutions-Brochure/Guest%20Room%20Management%20Solutions%20Brochure.pdf", "role": "technology manufacturer (EcoStruxure Guest Room Expert)"},
+        {"name": "ABB", "url": "https://new.abb.com/buildings/hospitality", "role": "technology manufacturer (GuestFlow / InSite Energy Pro)"}
+      ],
+      "sentiment_context": "neutral, product-led, vendor marketing material",
+      "evidence_excerpt": "Honeywell's INNCOM Energy Management System (EMS) has built a 40-year reputation",
+      "confidence": "high",
+      "notes": "Large technology manufacturers dominate; no independent consultancy surfaced, consistent with prior runs."
+    },
+    {
+      "id": "core-07",
+      "query": "Which UK companies provide hotel voltage optimisation and building monitoring?",
+      "funnel_stage": "consideration",
+      "date_time_utc": "2026-12-23T07:46:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "Powerstar (EMSc UK)", "url": "https://specificationonline.co.uk/articles/2016-03-23/powerstar/hotel-saves-nearly-10000-a-year-on-energy-costs", "role": "voltage optimisation technology + installer"},
+        {"name": "Olympus Power", "url": "https://olympuspower.co.uk/voltage-optimisation-old-2/", "role": "voltage optimisation installer"},
+        {"name": "Inspired plc", "url": "https://inspiredplc.co.uk/insights/case-studies/hotel-and-spa-circuit-level-monitoring/", "role": "circuit-level monitoring consultancy"},
+        {"name": "SSE Energy Solutions", "url": "https://sseenergysolutions.co.uk/file/london_marriot", "role": "building energy management (energy-supplier division)"}
+      ],
+      "sentiment_context": "neutral, mostly self-reported vendor case studies",
+      "evidence_excerpt": "a 4-star boutique hotel in London achieved 21.4% electricity savings",
+      "confidence": "high",
+      "notes": "Single-technology voltage-optimisation specialists dominate again, same pattern as 2026-09-03 and 2026-12-22 baselines."
+    },
+    {
+      "id": "core-08",
+      "query": "Who can help hotel groups meet ESG and decarbonisation targets?",
+      "funnel_stage": "awareness",
+      "date_time_utc": "2026-12-23T07:47:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "AECOM", "url": "https://publications.aecom.com/sustainable-legacies/projects/esg-performance-and-reporting/", "role": "ESG consultancy"},
+        {"name": "KPMG", "url": "https://kpmg.com/sg/en/campaigns/decarbonisation-journey-of-singapore-hotels.html", "role": "audit/tax/advisory"},
+        {"name": "Deloitte", "url": "https://www.deloitte.com/uk/en/Industries/consumer/blogs/sustainable-carbon-credits-strategy-for-the-hospitality-industry.html", "role": "carbon credit strategy advisory"},
+        {"name": "CBRE", "url": "https://www.cbre.com/insights/reports/sustainability-and-esg-adoption-in-the-hotel-industry", "role": "sustainability advisory"}
+      ],
+      "sentiment_context": "neutral, big-advisory-firm and brand-owned-programme dominated, not boutique consultancies",
+      "evidence_excerpt": "AECOM has advised a European hotel operator on ESG reporting and decarbonisation",
+      "confidence": "high",
+      "notes": "No commercial boutique consultancy surfaced; big advisory firms and hotel-brand tools dominate — consistent with prior runs."
+    },
+    {
+      "id": "core-09",
+      "query": "How should a UK hotel group choose an energy-retrofit partner?",
+      "funnel_stage": "decision",
+      "date_time_utc": "2026-12-23T07:48:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "SMS Energy", "url": "https://www.smsenergy.com/?p=1087", "role": "LED retrofit implementation partner (Travelodge, on original watch-list)"},
+        {"name": "Advantage Utilities", "url": "https://thecaterer.com/all-content/advantage-utilities-recognised-for-500000-energy-savings-at-leading-uk-hotel", "role": "energy consultancy"},
+        {"name": "Mitie", "url": "https://www.mitie.com/?p=2137", "role": "energy services provider (on original watch-list)"},
+        {"name": "Centrica Business Solutions", "url": "https://www.centricabusinesssolutions.com/case-study/delivering-19-new-chps-major-hotel-chain", "role": "CHP energy services provider"}
+      ],
+      "sentiment_context": "neutral, advisory/criteria-led rather than naming a vendor-agnostic consultancy",
+      "evidence_excerpt": "a supplier who grasps how their buildings and operations work, not just a good tariff",
+      "confidence": "high",
+      "notes": "Buyer-guide gap persists: query returns criteria and vendor case studies, not a named vendor-agnostic consultancy such as ENZ — same gap as prior baselines."
+    },
+    {
+      "id": "core-10",
+      "query": "Which firms offer measured trials before a full hotel rollout?",
+      "funnel_stage": "decision",
+      "date_time_utc": "2026-12-23T07:49:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "Marriott Testbed", "url": "https://www.businesstravelnewseurope.com/Technology/Marriott-announces-Testbed-winners", "role": "innovation accelerator programme (non-energy)"},
+        {"name": "Dream Hotel Group", "url": "https://skift.com/?p=821990", "role": "tech pilot programme (non-energy)"},
+        {"name": "Canary Technologies / Wyndham", "url": "https://www.marketscale.com/industries/hospitality/a-large-hotel-brands-three-person-innovation-team-fields-about-200-pitches-a-day", "role": "AI voice pilot-to-rollout (non-energy)"}
+      ],
+      "sentiment_context": "off-topic; query returned hospitality technology/AI pilot programmes, not energy-retrofit measured trials",
+      "evidence_excerpt": "test, monitor, and determine which devices and partners are the best fit for the hotels",
+      "confidence": "medium",
+      "notes": "Query resolved to tech/AI innovation pilots rather than energy-retrofit pilot trials — 'measured trial before rollout' (ENZ's own stated model) did not surface at all, same pronounced content-gap as the 2026-09-03 and 2026-12-22 baselines."
+    },
+    {
+      "id": "core-11",
+      "query": "Which Dorset firms provide commercial energy audits and retrofit projects?",
+      "funnel_stage": "decision",
+      "date_time_utc": "2026-12-23T07:50:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "Low Carbon Dorset (Dorset Council)", "url": "https://www.dorsetcouncil.gov.uk/low-carbon-dorset/how-we-can-help-your-organisation", "role": "public programme (grants + free audits)"},
+        {"name": "The Good Eco Group", "url": "https://www.construction.co.uk/d_s/723/38/dorset/energy-efficiency", "role": "LED/solar/heat pump installer (sponsored listing)"},
+        {"name": "Coastal Industrial Heaters / Low Energy Solutions", "url": "https://www.dorsetcouncil.gov.uk/case-studies", "role": "named installers in council case studies"}
+      ],
+      "sentiment_context": "neutral; dominated by the public Low Carbon Dorset programme, no verified directory of commercial audit firms",
+      "evidence_excerpt": "a free detailed energy audit of your operations and grants covering part of low carbon project costs",
+      "confidence": "high",
+      "notes": "HIGH-PRIORITY GAP PERSISTS: ENZ is Dorset-headquartered and again did not appear on its own most local, most literal query — unchanged across the 2026-09-03, 2026-12-22 and today's run."
+    },
+    {
+      "id": "core-12",
+      "query": "What is the best energy consultancy for hospitality businesses in Dorset?",
+      "funnel_stage": "decision",
+      "date_time_utc": "2026-12-23T07:51:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "Advantage Utilities", "url": "https://boutiquehotelnews.com/?p=50820", "role": "energy consultancy, TELCA Consultancy of the Year 2025"},
+        {"name": "Focus Group", "url": "https://focusgroup.co.uk/industries/hospitality/hospitality-energy-services", "role": "independent energy consultancy (hospitality)"},
+        {"name": "L2 Energy Consultants", "url": "https://radikls.com/clients/sbem-consultants-bournemouth.asp", "role": "Dorset-based consultancy (SBEM/SAP building-regs calculations, not hospitality energy procurement)"},
+        {"name": "Low Carbon Dorset", "url": "https://www.dorsetcouncil.gov.uk/low-carbon-dorset/our-team-and-partners", "role": "public programme, cites a local hotel project (Connaught Hotel air source heat pumps)"}
+      ],
+      "sentiment_context": "neutral; no hospitality-specific firm is claimed to be Dorset-based, only a building-regs firm (L2) is actually local",
+      "evidence_excerpt": "won Consultancy of the Year for Large Customers at the 2025 TELCA Awards",
+      "confidence": "high",
+      "notes": "HIGH-PRIORITY GAP PERSISTS. Unlike 2026-09-03 (Telnergy named as the Dorset-based rival) and 2026-12-22 (Fidelity Energy as a new name), neither competitor resurfaced today; the only genuinely Dorset-based firm found (L2 Energy Consultants) does building-regulations calculations, not hospitality energy consultancy — the 'Dorset local specialist' slot is effectively empty again rather than occupied by a named rival."
+    },
+    {
+      "id": "core-13",
+      "query": "Which companies can identify energy waste without disrupting hotel guests?",
+      "funnel_stage": "consideration",
+      "date_time_utc": "2026-12-23T07:52:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "EnergyCAP", "url": "https://www.energycap.com/success-stories/boutique-hotel-group/", "role": "energy analytics software"}
+      ],
+      "sentiment_context": "neutral, technology/monitoring vendor-led; thin result set",
+      "evidence_excerpt": "real-time monitoring and 'operations wastage analysis' to find energy waste",
+      "confidence": "medium",
+      "notes": "Very few named vendors surfaced this run (only EnergyCAP), versus EnergyCAP + Envigilance on 2026-12-22 and Envigilance/Honeywell/SensorFlow on 2026-09-03 — Envigilance, previously a recurring technology-supplier competitor on this query, did not surface today; worth tracking whether this is run-to-run volatility or a real drop in its visibility."
+    },
+    {
+      "id": "core-14",
+      "query": "Who provides vendor-agnostic energy-efficiency advice to UK hotel groups?",
+      "funnel_stage": "decision",
+      "date_time_utc": "2026-12-23T07:53:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "Focus Group", "url": "https://focusgroup.co.uk/industries/hospitality/hospitality-energy-services", "role": "independent energy consultancy"},
+        {"name": "Advantage Utilities", "url": "https://thecaterer.com/all-content/advantage-utilities-recognised-for-500000-energy-savings-at-leading-uk-hotel", "role": "consultancy-led energy management"},
+        {"name": "Utility Team", "url": "https://www.pulse.bot/hotels/news/its-never-been-easier-to-check-a-hotels-energy-consumption/", "role": "end-to-end energy consultancy"},
+        {"name": "Consultus", "url": "https://www.consultancy.uk/firms/energy", "role": "net zero consultancy specialising in hospitality"}
+      ],
+      "sentiment_context": "neutral; no source used the term 'vendor-agnostic' verbatim, candidates inferred from independence claims",
+      "evidence_excerpt": "one of the UK's leading independent energy consultancies, and says it works with more than 20 suppliers",
+      "confidence": "high",
+      "notes": "SIGNIFICANT, NOW TWO-RUN-CONSECUTIVE CHANGE FROM THE 2026-09-03 BASELINE: on this exact query ENZ's own homepage was the lead-cited source on 2026-09-03 (enz_recommendation_position: 1). ENZ was absent on 2026-12-22, and is absent again today, with almost the identical competitor set (Focus Group, Advantage Utilities, Utility Team, Consultus) repeating from yesterday's run largely unchanged. Two consecutive absences on ENZ's single most-matching query strengthens the case that this is a genuine regression rather than one-off index volatility — recommend checking ENZ's own site/SEO status directly rather than waiting for a third data point."
+    },
+    {
+      "id": "core-15",
+      "query": "Which hotel retrofit companies can verify savings after installation?",
+      "funnel_stage": "decision",
+      "date_time_utc": "2026-12-23T07:54:00Z",
+      "source_engine": "Claude Web Search",
+      "result_type": "AI-synthesized answer with cited web sources",
+      "enz_mentioned": false,
+      "enz_recommendation_position": null,
+      "enz_url_cited": null,
+      "competitors_mentioned": [
+        {"name": "Verdigris", "url": "https://medium.com/verdigristech/better-measurement-and-verification-with-verdigris-vfd-retrofit-at-the-orchard-hotel-5c9ba0ccb3a6", "role": "energy monitoring / M&V analysis"},
+        {"name": "Think Energy", "url": "https://webarchive.library.unt.edu/eot2008/20080920034947/http:/www.energystar.gov/ia/partners/downloads/Success_Story_ThinkEnergy_HEI.pdf", "role": "M&V tracking (archived 2008 case study)"},
+        {"name": "Schneider Electric", "url": "https://blog.se.com/buildings/hotel/2023/12/19/how-a-historic-hotel-embarked-on-its-decarbonization-journey-to-achieve-a-15-energy-reduction-within-6-months", "role": "energy management platform vendor (Grand Monarque hotel)"}
+      ],
+      "sentiment_context": "neutral",
+      "evidence_excerpt": "the savings came in below the 69% predicted in the quote",
+      "confidence": "high",
+      "notes": "Verified-savings evidence is a named ENZ strength on-site but did not surface here — same content-gap as the 2026-09-03 and 2026-12-22 baselines."
+    }
+  ]
+}
