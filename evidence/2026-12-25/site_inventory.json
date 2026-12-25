@@ -1,13 +1,10 @@
 {
-  "status": "carried_forward",
-  "collected_utc": "2026-12-24T13:08:44Z",
-  "original_collected_utc": "2026-12-24T13:08:44Z",
-  "original_collected_run_date": "2026-12-24",
-  "carried_forward_reason": "Today's live fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); reusing last verified crawl from 2026-12-24 rather than fabricating fresh data.",
+  "status": "ok",
+  "collected_utc": "2026-12-25T12:58:43Z",
   "source": "evolutionnetzero.com sitemap_index.xml (Yoast SEO)",
   "collection_method": "direct HTTPS fetch, no auth",
   "pages_count": 52,
-  "posts_count": 33,
+  "posts_count": 35,
   "pages": [
     "https://evolutionnetzero.com/",
     "https://evolutionnetzero.com/oh4-and-evo/",
@@ -95,6 +92,8 @@
     "https://evolutionnetzero.com/blog/are-your-beer-lines-costing-you-more-than-a-pint-at-a-time/",
     "https://evolutionnetzero.com/blog/a-customer-has-asked-about-your-sustainability-performance-are-you-ready-to-answer/",
     "https://evolutionnetzero.com/blog/you-cannot-manage-what-you-cannot-see-making-sense-of-your-buildings-energy-data/",
-    "https://evolutionnetzero.com/blog/you-cannot-manage-what-you-cannot-see-making-sense-of-your-buildings-energy-data-2/"
+    "https://evolutionnetzero.com/blog/you-cannot-manage-what-you-cannot-see-making-sense-of-your-buildings-energy-data-2/",
+    "https://evolutionnetzero.com/blog/south-facing-glazing-and-summer-overheating-have-you-looked-at-what-your-windows-are-doing/",
+    "https://evolutionnetzero.com/blog/are-you-heating-and-cooling-rooms-that-nobody-is-sleeping-in/"
   ]
 }
