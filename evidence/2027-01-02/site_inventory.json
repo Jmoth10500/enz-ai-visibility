@@ -1,13 +1,10 @@
 {
-  "status": "carried_forward",
-  "collected_utc": "2027-01-01T14:25:29Z",
-  "original_collected_utc": "2027-01-01T14:25:29Z",
-  "original_collected_run_date": "2027-01-01",
-  "carried_forward_reason": "Today's live fetch failed (<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>); reusing last verified crawl from 2027-01-01 rather than fabricating fresh data.",
+  "status": "ok",
+  "collected_utc": "2027-01-02T12:56:21Z",
   "source": "evolutionnetzero.com sitemap_index.xml (Yoast SEO)",
   "collection_method": "direct HTTPS fetch, no auth",
   "pages_count": 52,
-  "posts_count": 35,
+  "posts_count": 37,
   "pages": [
     "https://evolutionnetzero.com/",
     "https://evolutionnetzero.com/oh4-and-evo/",
@@ -52,7 +49,6 @@
     "https://evolutionnetzero.com/commercial-energy-procurement/",
     "https://evolutionnetzero.com/water-forensic-auditing/",
     "https://evolutionnetzero.com/luxury-water-saving-showers/",
-    "https://evolutionnetzero.com/find-the-right-solution/",
     "https://evolutionnetzero.com/hotel-energy-management/",
     "https://evolutionnetzero.com/hospitality-energy-management/",
     "https://evolutionnetzero.com/esos-energy-compliance-support/",
@@ -60,7 +56,8 @@
     "https://evolutionnetzero.com/energy-consultant-london/",
     "https://evolutionnetzero.com/energy-consultant-hampshire/",
     "https://evolutionnetzero.com/cleanable-shower-head/",
-    "https://evolutionnetzero.com/solar-for-dorset-farms/"
+    "https://evolutionnetzero.com/solar-for-dorset-farms/",
+    "https://evolutionnetzero.com/find-the-right-solution/"
   ],
   "posts": [
     "https://evolutionnetzero.com/blog/",
@@ -97,6 +94,8 @@
     "https://evolutionnetzero.com/blog/you-cannot-manage-what-you-cannot-see-making-sense-of-your-buildings-energy-data/",
     "https://evolutionnetzero.com/blog/you-cannot-manage-what-you-cannot-see-making-sense-of-your-buildings-energy-data-2/",
     "https://evolutionnetzero.com/blog/south-facing-glazing-and-summer-overheating-have-you-looked-at-what-your-windows-are-doing/",
-    "https://evolutionnetzero.com/blog/are-you-heating-and-cooling-rooms-that-nobody-is-sleeping-in/"
+    "https://evolutionnetzero.com/blog/are-you-heating-and-cooling-rooms-that-nobody-is-sleeping-in/",
+    "https://evolutionnetzero.com/blog/could-heat-be-escaping-your-roof-without-anyone-noticing/",
+    "https://evolutionnetzero.com/blog/if-your-energy-bills-arrive-as-one-total-what-are-you-actually-managing/"
   ]
 }
